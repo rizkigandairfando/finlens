@@ -1,0 +1,1 @@
+{ "name": "finlens", "version": "1.0.0", "private": true, "description": "Dashboard visualisasi & analisis keuangan dengan AI", "engines": { "node": ">=18" } }
